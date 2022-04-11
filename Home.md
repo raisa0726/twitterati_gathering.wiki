@@ -1,1 +1,3 @@
-Welcome to the twitterati_gathering wiki!
+ようこそ！ツイ廃の集いのWikiへ！
+ここには、開発のための資料を置いています。
+

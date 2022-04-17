@@ -6,7 +6,5 @@ yarn create next-app --typescript アプリ名
 ```
 
 ## ESLint + Prettierの導入
-**コードの整形ツールの導入**
-```bash
-cd アプリ名
-# ESLintはcreate時に勝手に入ってるのでファイルの書き換えのみでいいが、作り直しは以下のコマンド
+
+[Next.js + TypeScript + ESLint + Prettier の構成でサクッと環境構築する](https://zenn.dev/hungry_goat/articles/b7ea123eeaaa44)を参考に行った
